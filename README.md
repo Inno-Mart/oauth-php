@@ -75,3 +75,7 @@ header('Location: '.$url);
 ```sh
 composer install && vendor/bin/phpunit
 ```
+
+## Лицензия
+
+[MIT](LICENSE)

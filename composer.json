@@ -2,6 +2,7 @@
     "name": "innomart/oauth",
     "description": "Sign in with Inno-ID (OAuth 2.0 and OpenID Connect) for PHP and Laravel.",
     "type": "library",
+    "license": "MIT",
     "require": {
         "php": "^8.2",
         "ext-json": "*",
